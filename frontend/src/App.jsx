@@ -212,7 +212,7 @@ function App() {
               </div>
 
               <div>
-                <label className="text-xs text-slate-400 mb-1 block">Conso. précédente (kWh)</label>
+                <label className="text-xs text-slate-400 mb-1 block">Conso. Précédente (kWh)</label>
                 {/* Passage en type text */}
                 <input
                   type="text"
